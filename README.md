@@ -15,6 +15,8 @@
 - [x] Lab 09: Pointers and Dynamic Memory
 - [x] Lab 10: Records: Structures and Arrays of Structures
 - [x] Lab 11: File Input and Output
+- [x] Lab 12: Testing and Debugging
+- [x] Open-Ended Lab: Farm Record Keeping Program
 
 ## How to Run
 Each lab folder contains `task1.cpp` to `task4.cpp`. Compile and run any task with:
