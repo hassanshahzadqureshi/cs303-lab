@@ -14,6 +14,7 @@
 - [x] Lab 08: Two-Dimensional Arrays and Strings
 - [x] Lab 09: Pointers and Dynamic Memory
 - [x] Lab 10: Records: Structures and Arrays of Structures
+- [x] Lab 11: File Input and Output
 
 ## How to Run
 Each lab folder contains `task1.cpp` to `task4.cpp`. Compile and run any task with:
