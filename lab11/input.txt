@@ -1,0 +1,3 @@
+Programming is fun
+Files save data
+C++ is powerful
